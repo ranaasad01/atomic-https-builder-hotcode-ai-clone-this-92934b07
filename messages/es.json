@@ -1,0 +1,283 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "features": "Características",
+    "howItWorks": "Cómo Funciona",
+    "pricing": "Precios",
+    "faq": "Preguntas Frecuentes"
+  },
+  "navbar": {
+    "cta": "Comenzar Gratis"
+  },
+  "footer": {
+    "brand": "HotCode AI Builder",
+    "tagline": "El constructor de sitios web impulsado por IA que convierte tus ideas en sitios listos para producción en segundos.",
+    "cta": "Comenzar Gratis",
+    "copyright": "© 2024 HotCode AI Builder. Todos los derechos reservados."
+  },
+  "hero": {
+    "heading": "Construye Cualquier Sitio Web en Segundos — Solo Descríbelo",
+    "body": "HotCode AI convierte tus palabras en sitios web y aplicaciones completamente funcionales y listos para producción. Sin habilidades de diseño. Sin codificación. Solo tu idea y un único prompt.",
+    "cta": {
+      "primary": "Comenzar Gratis",
+      "secondary": "Ver Demo"
+    },
+    "badge": "Ahora en beta pública",
+    "subheading": "La forma más rápida de construir e implementar aplicaciones full-stack. Sin dolores de cabeza de infraestructura.",
+    "badges": [
+      "No credit card required",
+      "Deploy in one click",
+      "Powered by the latest AI models"
+    ]
+  },
+  "demo-bar": {
+    "heading": "Mira a la IA Construir en Tiempo Real",
+    "body": "Escribe un prompt y mira a HotCode AI generar un sitio web completo y estilizado ante tus ojos.",
+    "prompts": [
+      "Build me a SaaS landing page for a project management tool called TaskFlow",
+      "Create a personal portfolio for a UX designer with a dark theme and case studies",
+      "Generate an e-commerce storefront for handmade ceramic goods with a minimal aesthetic",
+      "Make a restaurant website for 'Ember & Oak' with a menu, reservations, and photo gallery",
+      "Design a startup landing page for an AI fitness coach app called PulseAI"
+    ]
+  },
+  "features": {
+    "heading": "Todo lo Que Necesitas para Lanzar Más Rápido",
+    "body": "Desde el primer prompt hasta la URL en vivo, HotCode AI maneja el diseño, el código y la implementación — para que te enfoque en lo que importa.",
+    "eyebrow": "Características Poderosas",
+    "subheading": "Todo lo que necesitas para construir, implementar y escalar.",
+    "items": [
+      {
+        "title": "AI Generation",
+        "description": "Describe your site in plain English and get a pixel-perfect, responsive layout in under 10 seconds."
+      },
+      {
+        "title": "Visual Editor",
+        "description": "Click any element to tweak copy, colors, fonts, and layout without touching a single line of code."
+      },
+      {
+        "title": "One-Click Deploy",
+        "description": "Push your site live on a global CDN with a custom domain in one click — zero DevOps required."
+      },
+      {
+        "title": "Component Library",
+        "description": "Choose from 200+ pre-built, AI-optimized sections: heroes, pricing tables, testimonials, and more."
+      },
+      {
+        "title": "Realtime Collaboration",
+        "description": "Invite teammates to edit simultaneously. Changes sync instantly across every browser."
+      },
+      {
+        "title": "Export Clean Code",
+        "description": "Download production-ready Next.js + Tailwind CSS source code at any time, no lock-in."
+      }
+    ]
+  },
+  "how-it-works": {
+    "heading": "De la Idea al Sitio en Vivo en Tres Pasos",
+    "body": "HotCode AI elimina cada obstáculo entre tu visión y una URL en vivo y compartible.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Describe Your Vision",
+        "description": "Type a prompt like 'a SaaS landing page for a time-tracking tool' and let the AI understand your intent, audience, and style."
+      },
+      {
+        "number": "02",
+        "title": "Refine with AI",
+        "description": "Review the generated layout, ask the AI to adjust sections, swap colors, rewrite copy, or add new components — all in natural language."
+      },
+      {
+        "number": "03",
+        "title": "Deploy Instantly",
+        "description": "Hit publish and your site goes live on a lightning-fast global CDN with HTTPS, a free subdomain, and optional custom domain support."
+      }
+    ]
+  },
+  "preview-showcase": {
+    "heading": "Sitios Reales Construidos con HotCode AI",
+    "body": "Cada sitio a continuación fue generado a partir de un único prompt — luego refinado en minutos. Así es como podría verse tu próximo proyecto.",
+    "items": [
+      {
+        "title": "TaskFlow",
+        "description": "Project management SaaS landing page with animated hero, pricing table, and feature grid",
+        "image": "/images/taskflow-saas-landing-page.jpg"
+      },
+      {
+        "title": "Ember & Oak",
+        "description": "Restaurant website with full-bleed photography, online reservations, and seasonal menu",
+        "image": "/images/ember-oak-restaurant-website.jpg"
+      },
+      {
+        "title": "PulseAI",
+        "description": "Fitness coaching app landing page with gradient hero, testimonials, and app store CTAs",
+        "image": "/images/pulseai-fitness-app-landing.jpg"
+      },
+      {
+        "title": "Mara Studio",
+        "description": "UX designer portfolio with case study grid, dark theme, and smooth scroll transitions",
+        "image": "/images/mara-studio-ux-portfolio.jpg"
+      },
+      {
+        "title": "CeramicCo",
+        "description": "E-commerce storefront with product gallery, cart, and minimal editorial layout",
+        "image": "/images/ceramicco-ecommerce-storefront.jpg"
+      }
+    ]
+  },
+  "pricing": {
+    "heading": "Precios Simples y Transparentes",
+    "body": "Comienza gratis y escala según creces. Sin tarifas ocultas, sin facturas sorpresa.",
+    "eyebrow": "Precios Transparentes",
+    "subheading": "Paga solo por lo que usas. Escala sin sorpresas.",
+    "tiers": [
+      {
+        "name": "Free",
+        "price": "$0",
+        "period": "/mo",
+        "features": [
+          "3 AI-generated sites",
+          "1 GB bandwidth",
+          "HotCode subdomain",
+          "Community support",
+          "Export HTML/CSS"
+        ],
+        "cta": "Get Started Free",
+        "highlighted": false
+      },
+      {
+        "name": "Pro",
+        "price": "$29",
+        "period": "/mo",
+        "features": [
+          "Unlimited AI-generated sites",
+          "100 GB bandwidth",
+          "Custom domain",
+          "Priority AI generation",
+          "Next.js + Tailwind export",
+          "Email support",
+          "Realtime collaboration (up to 3 seats)"
+        ],
+        "cta": "Start Pro Trial",
+        "highlighted": true
+      },
+      {
+        "name": "Enterprise",
+        "price": "Custom",
+        "period": "pricing",
+        "features": [
+          "Everything in Pro",
+          "Unlimited bandwidth",
+          "SSO & team management",
+          "Dedicated AI compute",
+          "SLA guarantee",
+          "White-label option",
+          "Dedicated account manager"
+        ],
+        "cta": "Contact Sales",
+        "highlighted": false
+      }
+    ]
+  },
+  "testimonials": {
+    "heading": "A los Constructores les Encanta HotCode AI",
+    "body": "Desde fundadores en solitario hasta equipos de agencias, HotCode AI está cambiando cómo se construye la web.",
+    "eyebrow": "Amado por Desarrolladores",
+    "items": [
+      {
+        "name": "Marcus Delgado",
+        "role": "Founder at Launchpad Studio",
+        "quote": "I went from idea to a live client site in 40 minutes. HotCode AI generated the layout, I tweaked the copy, and we were done. My client thought I'd worked on it for a week.",
+        "avatar": "/images/avatar-marcus-delgado.jpg"
+      },
+      {
+        "name": "Yuki Tanaka",
+        "role": "Lead Developer at Crescent Digital",
+        "quote": "The exported Next.js code is genuinely clean. We use HotCode to prototype, then hand off the code to our dev team. It's cut our scoping phase by 60%.",
+        "avatar": "/images/avatar-yuki-tanaka.jpg"
+      },
+      {
+        "name": "Amara Osei",
+        "role": "Product Designer at Novu",
+        "quote": "I'm not a developer, but I shipped my own portfolio site without asking engineering for help once. The AI understood my aesthetic from the first prompt.",
+        "avatar": "/images/avatar-amara-osei.jpg"
+      },
+      {
+        "name": "Lena Hoffmann",
+        "role": "CTO at Stackr",
+        "quote": "We evaluated five AI builders. HotCode was the only one that produced code we'd actually put in production. The Tailwind output is structured, readable, and maintainable.",
+        "avatar": "/images/avatar-lena-hoffmann.jpg"
+      },
+      {
+        "name": "Raj Patel",
+        "role": "Solo Founder",
+        "quote": "I built and launched three micro-SaaS landing pages in a single weekend. Each one took about 20 minutes from prompt to live URL. The ROI is insane.",
+        "avatar": "/images/avatar-raj-patel.jpg"
+      }
+    ]
+  },
+  "faq": {
+    "heading": "Preguntas Frecuentes",
+    "body": "Todo lo que necesitas saber antes de comenzar a construir.",
+    "eyebrow": "¿Preguntas?",
+    "items": [
+      {
+        "question": "Do I need to know how to code?",
+        "answer": "Not at all. HotCode AI is designed for everyone from non-technical founders to seasoned developers. You describe what you want in plain English, and the AI handles all the code."
+      },
+      {
+        "question": "What kind of sites can I build?",
+        "answer": "Landing pages, SaaS marketing sites, portfolios, restaurant sites, e-commerce storefronts, blogs, and more. If you can describe it, HotCode AI can build it."
+      },
+      {
+        "question": "Can I export the code and host it myself?",
+        "answer": "Yes. Pro and Enterprise plans let you export production-ready Next.js + Tailwind CSS source code at any time. You own your code completely."
+      },
+      {
+        "question": "How does the free plan work?",
+        "answer": "The Free plan lets you generate up to 3 sites, host them on a HotCode subdomain, and export HTML/CSS. No credit card required to sign up."
+      },
+      {
+        "question": "Is my data and content secure?",
+        "answer": "All data is encrypted in transit and at rest. We never use your site content to train AI models without explicit consent. Enterprise plans include additional data isolation options."
+      },
+      {
+        "question": "Can multiple people work on a site at the same time?",
+        "answer": "Yes. Pro plans support up to 3 simultaneous collaborators with realtime sync. Enterprise plans offer unlimited seats and team management."
+      },
+      {
+        "question": "What AI models power HotCode AI?",
+        "answer": "HotCode uses a proprietary ensemble of frontier language and vision models, fine-tuned specifically for web design and front-end code generation."
+      },
+      {
+        "question": "Can I connect a custom domain?",
+        "answer": "Yes, custom domain support is available on the Pro and Enterprise plans. Setup takes under two minutes with guided DNS instructions."
+      }
+    ]
+  },
+  "cta-final": {
+    "heading": "Tu Próximo Sitio Está a Un Prompt de Distancia",
+    "body": "Únete a miles de fundadores, diseñadores y desarrolladores que están lanzando más rápido con HotCode AI. Comienza gratis — sin tarjeta de crédito, sin configuración, sin límites en la imaginación.",
+    "cta": "Comenzar Gratis",
+    "badges": [
+      "Free forever plan available",
+      "Live site in under 60 seconds",
+      "No credit card required"
+    ]
+  },
+  "cta": {
+    "button": "Comenzar a Construir",
+    "heading": "¿Listo para enviar más rápido?",
+    "note": "Sin tarjeta de crédito requerida. Implementa en minutos.",
+    "subheading": "Únete a cientos de desarrolladores que construyen con Hotcode."
+  },
+  "howItWorks": {
+    "eyebrow": "Proceso Simple",
+    "heading": "De código a en vivo en tres pasos",
+    "subheading": "Construye localmente, envía para implementar. Eso es todo."
+  },
+  "why": {
+    "heading": "¿Por qué elegir Hotcode?",
+    "subheading": "Construido para la velocidad, diseñado para desarrolladores."
+  }
+}
